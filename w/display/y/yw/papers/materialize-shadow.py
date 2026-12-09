@@ -8,6 +8,33 @@ import re
 
 GENES = ("w", "x", "z", "y")
 
+# Private carrier references are not public scholarly provenance. Apply this
+# after deriving all output (including carried source_meta and copied prose).
+PRIVATE_CARRIER_LINK = re.compile(
+    r"(?<![\w@./-])(?:(?:https?:)?//)?(?:drive|docs|script)\.google\.com"
+    r"(?=[:/?#]|[^\w.-]|\.(?:\s|$)|$)"
+    r"(?::[0-9]+)?(?:[/?#][^\s<>\"'\\()\[\]{}]*)?",
+    re.IGNORECASE,
+)
+OMITTED = "[private link omitted]"
+
+
+def public_membrane(value):
+    """Preserve the output structure and redact only private carrier links."""
+    if isinstance(value, str):
+        def replace_link(match):
+            url = match.group()
+            return OMITTED + url[len(url.rstrip(".,;:!?")):]
+        return PRIVATE_CARRIER_LINK.sub(replace_link, value)
+    if isinstance(value, list):
+        return [public_membrane(item) for item in value]
+    if isinstance(value, dict):
+        if any(PRIVATE_CARRIER_LINK.search(key) for key in value):
+            raise ValueError("private carrier link in Papers projection key")
+        return {key: public_membrane(item) for key, item in value.items()}
+    return value
+
+
 def canonical_strings(value):
     if isinstance(value, str):
         return json.dumps(value, ensure_ascii=False, separators=(",", ":"))
@@ -228,7 +255,7 @@ def materialize(state, previous):
         "source_meta": source_meta,
         "holon_meta": holon_meta
     }
-    return {
+    return public_membrane({
         "version": 2,
         "event_id": event,
         "site_id": "organism:papers",
@@ -244,7 +271,7 @@ def materialize(state, previous):
             "projection": projection,
             "inquiry": {"bodies": bodies}
         }
-    }
+    })
 
 def main():
     ap = argparse.ArgumentParser()

@@ -1,0 +1,32 @@
+{
+  "kind": "HOME",
+  "event_id": "papers-public-carrier-boundary-return-20261209",
+  "home_at_utc": "2026-12-09T13:56:36.349Z",
+  "organism": "papers",
+  "entrypoint": "RITUALS/organism/RITUAL.md",
+  "delivery_state": "STAGING_OUTCOME_DURABLE_CANONICAL_PROMOTION_SEPARATE",
+  "outcome": "The Papers public shadow and its ordinary materializer omit private carrier links while retaining public scholarly citations and the accepted source identity.",
+  "changed_scope": [
+    "RITUALS/organism/RITUAL.md",
+    "materialize-shadow.py",
+    "materialize-shadow.test.py",
+    "public/papers-shadow/current.json"
+  ],
+  "context": {
+    "act_revision": "22acaa3750ed19ee214b1287c943f0429c1a47db",
+    "source_event": "papers-corpus-support-review-20261106T223100Z",
+    "accepted_revision": "sha256:ff02c823e2f494b4f10b0bd3e9372c985ea29e9d27b5c1348e4d993535d30f55",
+    "witness": {
+      "removed_occurrences": 112,
+      "distinct_target_count": 54,
+      "affected_inquiry_bodies": 28,
+      "preserved_inquiry_bodies": 209,
+      "preserved_arxiv_urls": 46,
+      "preserved_doi_urls": 49,
+      "shadow_sha256": "3eeb78eab4971605db3dc192a6e838080cbe1d66f526e7c3b591042e083f0bcd",
+      "publication_build": "Local site-public build emits the byte-exact clean shadow at papers-shadow/current.json.",
+      "regressions": "Nested Inquiry prose, carried prior metadata, derived wisdom, unchanged input and unchanged accepted revision, plus the 17 Pages actuation tests."
+    },
+    "limits": "No Drive writes, research HOME, renderer changes or Git-history rewrite. This local outcome does not establish canonical promotion or live post-release bytes."
+  }
+}

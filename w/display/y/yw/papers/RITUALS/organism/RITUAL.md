@@ -1,7 +1,7 @@
 ---
 name: papers
 description: "Local ritual receptor for the public Papers site-holon: preserve its tetrahedral point-population body, source authorship/provenance, recursive inquiry lineage, readable holon metabolism, identity-owned shader/interaction and private-to-public feed boundary."
-version: "3.17"
+version: "3.18"
 ---
 
 # PAPERS SITE-HOLON RITUAL — local public inquiry body
@@ -51,6 +51,8 @@ not:
 `visitor → Worker → Papers`.
 
 Transport evolution must preserve the same Papers-local rendering/interaction contract. Do not expose private Drive identifiers merely to make live coupling easier.
+
+The static shadow omits Drive, Docs and Apps Script carrier links even when they arrive within accepted Inquiry prose or retained source metadata. A private target is shown as omitted, not as a public citation. Public scholarly provenance (e.g. DOI and arXiv), organism identities, authored relations and the accepted ledger revision are preserved. Apply this boundary to the complete derived shadow, after carry-forward, without rewriting the research sources or manufacturing a new source HOME. The accepted revision and the emitted bytes are separate witnesses.
 
 ### Acknowledged-base live circulation
 
