@@ -4,22 +4,21 @@
   "home": {
     "changed_scope": [
       "RITUALS/organism/RITUAL.md",
-      "lens-source.gles-capture.cjs",
-      "lens-source.gles.test.py",
-      "sierpinski.js",
-      "sierpinski.test.cjs"
+      "materialize-shadow.py",
+      "materialize-shadow.test.py",
+      "public/papers-shadow/current.json"
     ],
     "delivery_state": "STAGING_OUTCOME_DURABLE_CANONICAL_PROMOTION_SEPARATE",
-    "outcome": "The owner measures, paginates and paints the active lens reading in classic monospace."
+    "outcome": "The Papers public shadow and its ordinary materializer omit private carrier links while retaining public scholarly citations and the accepted source identity."
   },
-  "observed_at_utc": "2026-12-04T19:43:46.438959Z",
+  "observed_at_utc": "2026-12-09T14:51:25.112855Z",
   "owner": "papers",
   "phenotype": null,
-  "reflected_home_event": "papers-compass-gallery-reading-return-20261204",
+  "reflected_home_event": "papers-public-carrier-boundary-return-20261209",
   "rituals": [
     {
       "path": "RITUALS/organism/RITUAL.md",
-      "sha256": "f2c8f33f4c80c4a340798d3c92c58806efedb9878953f4eae8b3e36c1c8b011c"
+      "sha256": "f041051fabb6fe485cef1d3d1230387d76a32c8db56324ad3637107275cb6768"
     }
   ],
   "shell": {
@@ -32,6 +31,6 @@
   },
   "substrate_witness": {
     "kind": "git",
-    "source_revision": "70f46e81f2e12fca765f7f9532782fc51c9a16be"
+    "source_revision": "5aee295c365fb1755e3032078bd888f02805ee9c"
   }
 }
