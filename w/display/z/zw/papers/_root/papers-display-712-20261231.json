@@ -1,0 +1,17 @@
+{
+  "event_id": "papers-display-712-20261231",
+  "kind": "HOME",
+  "home_at_utc": "2026-12-31T22:37:21.776Z",
+  "organism": "papers",
+  "entrypoint": "RITUALS/papers/RITUAL.md",
+  "changed_scope": [
+    "sierpinski.js"
+  ],
+  "outcome": "Restore zero-argument tutorialCandidates and invalidate the cached pool on activation.",
+  "context": {
+    "act": "6c70a5b65e9b70a529df25a85abac19e790e04e4",
+    "encounter": "610cb6386512237798b4e12d2f0a5f4fe8f70ab7:w/display/z/zw/papers/_stomach/NUTRIENT__display-712.md",
+    "witness": "Reproduced #712 before. Unchanged _source_presentation and Node sierpinski.test.cjs with local shadow pass after. Git blob readback matches. Hosted build pending."
+  },
+  "delivery_state": "STAGING_OUTCOME_DURABLE_CANONICAL_PROMOTION_SEPARATE"
+}

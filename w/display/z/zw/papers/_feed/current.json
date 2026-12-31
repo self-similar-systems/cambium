@@ -3,16 +3,15 @@
   "constitution": null,
   "home": {
     "changed_scope": [
-      "sierpinski.js",
-      "sierpinski.test.cjs"
+      "sierpinski.js"
     ],
     "delivery_state": "STAGING_OUTCOME_DURABLE_CANONICAL_PROMOTION_SEPARATE",
-    "outcome": "Reuse tutorial eligibility for a stable population, recheck ancestry and select a fresh specimen on activation."
+    "outcome": "Restore zero-argument tutorialCandidates and invalidate the cached pool on activation."
   },
-  "observed_at_utc": "2026-12-31T21:23:55.813Z",
+  "observed_at_utc": "2026-12-31T22:37:25.152Z",
   "owner": "papers",
   "phenotype": null,
-  "reflected_home_event": "papers-llll-latency-20261231",
+  "reflected_home_event": "papers-display-712-20261231",
   "rituals": [
     {
       "path": "RITUALS/papers/RITUAL.md",
@@ -25,10 +24,10 @@
     "stomach_direct": [
       "NUTRIENT__source-inquiry-metabolite-projection__20260926.md"
     ],
-    "waste_direct_count": 76
+    "waste_direct_count": 77
   },
   "substrate_witness": {
     "kind": "git",
-    "source_revision": "1ef9fda6f27c399eff51a5200dd1aa4e39243fe9"
+    "source_revision": "cffb69f49628232cc93578eb70aa3a7422bdfed6"
   }
 }

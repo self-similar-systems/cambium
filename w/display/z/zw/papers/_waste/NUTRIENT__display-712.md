@@ -1,0 +1,1 @@
+Philipp, chat 2026-12-31: “oh und kurze info der letzte pull ging nicht durch”. Screenshot of #299 merge, display membrane #712. Job 164240488742 failed at Papers _source_presentation. Restore the zero-argument entry without sacrificing activation-time eligibility checks or relaxing the witness.
