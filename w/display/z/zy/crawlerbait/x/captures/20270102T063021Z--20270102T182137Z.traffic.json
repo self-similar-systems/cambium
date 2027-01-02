@@ -1,0 +1,432 @@
+{
+  "captured_at": "2027-01-02T18:31:37Z",
+  "functional_provider_fields": [
+    "datetime",
+    "clientIP",
+    "userAgent",
+    "clientRequestPath",
+    "clientRequestHTTPMethodName",
+    "edgeResponseStatus"
+  ],
+  "never_captured_fields": [
+    "clientRequestQuery"
+  ],
+  "phenotype_by_being": {
+    "00c73add09c9352f4825230a": {
+      "genome": "a7aa373ce3c14c077665659dea05f45c14d5d0950dccd289da2ddeeba740fdcd",
+      "samples": 2
+    },
+    "0269e80af8f3932188bbebea": {
+      "genome": "04db960da0ca8cdfde6409498f7080f2b4b08545e425d6d1bb32cc203cfc8b4f",
+      "samples": 45
+    },
+    "0f42d286eef87feb36ac468b": {
+      "genome": "3de3f584614f8b02b2824cba29bf809c29f51c6617265d7b01d940f89336aaed",
+      "samples": 144
+    },
+    "15e47cc04b15cde7f96e19ff": {
+      "genome": "e2e7398a4bf809c02540971c75b09d8ee8ef4832a2a43d2568703030e20e513d",
+      "samples": 2
+    },
+    "16a79236f086010434512075": {
+      "genome": "a62b1ee9fa7a6037161d4694b0c802d588e3b3cf7b20c2a5b16262b3bfdad124",
+      "samples": 99
+    },
+    "1924927978813f11d7f6323b": {
+      "genome": "df55b652cf4130dbb53c76956b2e8d1c392a0ff2696d0324bb2ab8d0611b3a28",
+      "samples": 2
+    },
+    "21a1797797bb02a1e6bc368c": {
+      "genome": "4c67f9d2f126f4e3d12541aacc384342135311f4b2f14587cc5c609d9a6fa67c",
+      "samples": 3
+    },
+    "21adf3315b0bcb23f2e68e56": {
+      "genome": "f60a9c7c7554ffc6877eb1baab3080b13c72be5d24892622ce27c5925b4ba90a",
+      "samples": 25
+    },
+    "24c689e8c0b44ef27c979d57": {
+      "genome": "19e091b459a611cb0a432199741e9978a1e4d8c85210110e2b6895b04337a65b",
+      "samples": 2
+    },
+    "2a326ccd3a9ed0e9db4b13fb": {
+      "genome": "dff08227f42ae188b792501f8e60f75f3c5a0249352dbc82fc5687551bb48092",
+      "samples": 2
+    },
+    "2e0e011a6648abb06ee9059e": {
+      "genome": "d3f6fe1fdbce98062bfe6cb678485e259364cabb8dba3fb25cd95c7e0d6d328c",
+      "samples": 2
+    },
+    "309e18fb0196262ac5966faa": {
+      "genome": "4ebef3abb4ab4c7d0a29b7ea50b7d4a2f2654cc37176c1f45a2ef7b751a75b1f",
+      "samples": 5
+    },
+    "46f975b0ea221b7ccdfb322c": {
+      "genome": "84500af40453d47bdfec7f535ce4d5f64eb286d4871ce92a294ad3565d039245",
+      "samples": 4
+    },
+    "49df1b29339443575d196d21": {
+      "genome": "3d784aba08a75e4144aadb052fec0fe1f31822c41153e59e87a0a2fbd00135ee",
+      "samples": 2
+    },
+    "4c0c9f8460af94dfdddc7895": {
+      "genome": "62f1a997dd01e96d9a4d88399f0b315edce6936d20d3b81b3bcc3e0617ac4371",
+      "samples": 6
+    },
+    "4c67b8852430fca2b6801e44": {
+      "genome": "67f84c36e09c2c29254783e2161baa453e7b1b767858f0880dce017543bc22e8",
+      "samples": 2
+    },
+    "4f1f3a5c029a7e3dc0297738": {
+      "genome": "ebae3f6ea41095461d58ffbc33286e6a917bf864d93089e6a323569c2c7c2486",
+      "samples": 2
+    },
+    "51bf250e117c80137f852fec": {
+      "genome": "b5f5fc2a2f78cf67a7534994f79c9a332900446e89cdffe60cdcf4a422b536c4",
+      "samples": 8
+    },
+    "54bbdcaa94aa6e9321d4df62": {
+      "genome": "b4cd492e55146d17cf9c6efc45bf6ce18a95fc955dd130944364198e29bfa123",
+      "samples": 2
+    },
+    "56c3de68df3aef28c4b5e5d5": {
+      "genome": "5b9af9571b5f4dd7679328d63eb280bad43b999e340a6738f77a6323eb5ecc7e",
+      "samples": 4
+    },
+    "5e799495316e57f07453e0e6": {
+      "genome": "4a703333273a078e36d5f0c01b5c016bf9c1db24548b5dd51a8f661eb042e455",
+      "samples": 16
+    },
+    "608a8ec1192814c8cea59796": {
+      "genome": "b9ffee7fc47357d206410ce3aae4b3e6b7d3aaa60b4894a6473f530dfab7ac99",
+      "samples": 4
+    },
+    "73e533141eaee9dc2f1eec8b": {
+      "genome": "a849f823703b184bd28604a9044f81702fe104e8f3635cb50e7b675a2ffd39ba",
+      "samples": 19
+    },
+    "782d12cfa4ed3b721416f2f9": {
+      "genome": "f271ddf83403d3e2ae52d8b3b8e9b4d8a1ab7eb50e665f98d3765b9402b78c96",
+      "samples": 2
+    },
+    "7bc560ec66739b110fe73735": {
+      "genome": "00fcf5ef43f59438020ff848306ec4713c26e412cc0729359e17bec4d13de820",
+      "samples": 2
+    },
+    "8849658c2758afa412d92788": {
+      "genome": "3d20712950a4b68064bfbfb5a5fc833a1dc5d28624a553ebaa60a337ceecc6f5",
+      "samples": 2
+    },
+    "8e7c967f56f3d743ce5d33b4": {
+      "genome": "7e12d0039dde13cec436831c48058dd21937f6aaa789a60112700e921bf38ebc",
+      "samples": 101
+    },
+    "9782da440c094366517d99cc": {
+      "genome": "99ad08a88183724e5d3350c0dea5532c4796f96b5050e0d6e10b0c5ddf446e26",
+      "samples": 2
+    },
+    "9a68881b26741f221e50ed32": {
+      "genome": "b72f9bf4819f4e09832c5c9c29a258efb7be74b31a4164b09f3490a9fc933704",
+      "samples": 2
+    },
+    "9e1d6b9f1aa8fdc2bcf5705a": {
+      "genome": "b2ccf54df6cb1a4b36478d4f14f0837efd0f6d2d538e2feee35c24d8e1a60ecb",
+      "samples": 2
+    },
+    "b5d795695949f95bc55592f0": {
+      "genome": "637059fd642bf37d1341dee9aba05cbb2585a144a61cb95e6133fc809f92fd7f",
+      "samples": 4
+    },
+    "b80e4d06c6e573da55da8813": {
+      "genome": "6d328630a7c443e74dcd8f6189cca04daf7a92661d1a22b9d986d8c7f14731c7",
+      "samples": 2
+    },
+    "ba711b68df53a870c9b11052": {
+      "genome": "035c41a4260600285194d2959413a9dd6a7376aceb74400f6345fd4022f43e99",
+      "samples": 23
+    },
+    "c3fff100867e2253a43092a0": {
+      "genome": "03c3846f2d1d2756e53a082d44530f59768927418449b36f88f27771f841c6c4",
+      "samples": 4
+    },
+    "c41056e1924b2eec96223953": {
+      "genome": "6bd30f7894f42851244ab53308b3642fbc4f15854bcd37151cea495634f77f52",
+      "samples": 4
+    },
+    "c9d7f9af8cf65a61c891f17e": {
+      "genome": "e4227d1752fbc0de9eae5a4c4a09345fa2dd2cf4d084cc4a0f713769fcbc953a",
+      "samples": 5
+    },
+    "d241ebcc57fedcc6018d8a25": {
+      "genome": "b93a672d7dd6c50cfb4c3db4112d55d8362fd03eed95155a2db746e9773499e9",
+      "samples": 289
+    },
+    "d4de93fd7a51d4030c940e4c": {
+      "genome": "7da770a059f3449e4e1f0cb62ffd6c32d50933ff67b4af9acd3ef55a50108e36",
+      "samples": 83
+    },
+    "d8206ac19fc50c5610d7ab05": {
+      "genome": "e6d832fef9a5858728362620b6c4ddb63c8d0d583eabc55c6e62bbb87deb9e32",
+      "samples": 342
+    },
+    "e5ac41eed82b68ccceb44412": {
+      "genome": "8d23f2c652e1e3eb1599e6fbc01a2d9f9465ae5eafa3e644ca639a1feb314c98",
+      "samples": 2
+    },
+    "efb7e6af24d0d8d391c67915": {
+      "genome": "a1758671d4dd8c0a9ca0446a981f841664d6237650c5a0113079540e6d88c492",
+      "samples": 2
+    },
+    "f34877a91279409c666d7531": {
+      "genome": "2d131c199c6e0cbb72e988e953709965ad70584086103df4310e8193ff9b0bce",
+      "samples": 2
+    },
+    "f974aa012467271bdc3f7b22": {
+      "genome": "015a95187b13bd0ab2d7450e8e1678ed6712e7ee771688f4caf0d993a65ff2be",
+      "samples": 2
+    },
+    "fdd46846a02080a9bbbaa08f": {
+      "genome": "ca19537256d10a5803bb9a28154f42fd8ed2d3048ad3ce16c6b8a42660b89763",
+      "samples": 2
+    },
+    "ff7fbbe713dbcf581b13f299": {
+      "genome": "4b87e584d15a45784d1d3131622dd2ae99070daa55635db47cedde6f96fee9d9",
+      "samples": 4
+    }
+  },
+  "phenotype_field_shards": [
+    [
+      "apiGatewayMatchedEndpoint",
+      "apiGatewayMatchedHost",
+      "cacheStatus",
+      "clientASNDescription",
+      "clientAsn",
+      "clientAsnDescription",
+      "clientCountryName",
+      "clientDeviceType",
+      "clientIp",
+      "clientRequestHTTPHost",
+      "clientRequestHTTPProtocol",
+      "clientRequestHttpHost",
+      "clientRequestHttpMethodName",
+      "clientRequestProtocol",
+      "clientRequestScheme",
+      "clientSSLProtocol",
+      "clientSslProtocol",
+      "clientTlsKeyExchangeGroup"
+    ],
+    [
+      "date",
+      "datetimeFifteenMinutes",
+      "datetimeFiveMinutes",
+      "datetimeHour",
+      "datetimeMinute",
+      "edgeResponseContentTypeMatched",
+      "edgeResponseContentTypeMatchedByWildcard",
+      "edgeResponseContentTypeName",
+      "firewallForAiAnyPiiCategory",
+      "firewallForAiCustomTopicCategoriesScoresMin",
+      "firewallForAiCustomTopicCategories_score",
+      "firewallForAiCustomTopicCategories_topicLabel",
+      "firewallForAiInjectionScore",
+      "firewallForAiPiiCategories",
+      "firewallForAiUnsafeTopicCategories",
+      "httpApplicationVersion",
+      "leakedCredentialCheckResult",
+      "originResponseDurationMs"
+    ],
+    [
+      "originResponseHeaderReceiveDurationMs",
+      "originResponseStatus",
+      "originTcpHandshakeDurationMs",
+      "originTlsHandshakeDurationMs",
+      "originTlsKeyExchangeGroup",
+      "payPerCrawlStatus",
+      "productMatches_product",
+      "productMatches_ruleIds",
+      "productMatches_rulesetId",
+      "productMatches_rulesetVersion",
+      "rayName",
+      "requestSource",
+      "rulesMetadata_metadataKey",
+      "rulesMetadata_metadataValue",
+      "rulesMetadata_ruleId",
+      "schemaValidationLearnedOutcome",
+      "schemaValidationLearnedViolations_errorClass",
+      "schemaValidationLearnedViolations_errorDetail"
+    ],
+    [
+      "schemaValidationLearnedViolations_location",
+      "schemaValidationLearnedViolations_target",
+      "schemaValidationUploadedOutcome",
+      "schemaValidationUploadedViolations_errorClass",
+      "schemaValidationUploadedViolations_errorDetail",
+      "schemaValidationUploadedViolations_location",
+      "schemaValidationUploadedViolations_target",
+      "securityAction",
+      "securitySource",
+      "sessionIdHash",
+      "userAgentBrowser",
+      "userAgentOS",
+      "userAgentOs",
+      "verifiedBotCategory",
+      "webAssetsLabelsManaged",
+      "webAssetsOperationId",
+      "zoneVersion"
+    ]
+  ],
+  "private_recognition_fields": [
+    "clientIP",
+    "userAgent"
+  ],
+  "provider_advertised_fields": [
+    "apiGatewayMatchedEndpoint",
+    "apiGatewayMatchedHost",
+    "cacheStatus",
+    "clientASNDescription",
+    "clientAsn",
+    "clientAsnDescription",
+    "clientCountryName",
+    "clientDeviceType",
+    "clientIP",
+    "clientIp",
+    "clientRequestHTTPHost",
+    "clientRequestHTTPMethodName",
+    "clientRequestHTTPProtocol",
+    "clientRequestHttpHost",
+    "clientRequestHttpMethodName",
+    "clientRequestPath",
+    "clientRequestProtocol",
+    "clientRequestQuery",
+    "clientRequestScheme",
+    "clientSSLProtocol",
+    "clientSslProtocol",
+    "clientTlsKeyExchangeGroup",
+    "date",
+    "datetime",
+    "datetimeFifteenMinutes",
+    "datetimeFiveMinutes",
+    "datetimeHour",
+    "datetimeMinute",
+    "edgeResponseContentTypeMatched",
+    "edgeResponseContentTypeMatchedByWildcard",
+    "edgeResponseContentTypeName",
+    "edgeResponseStatus",
+    "firewallForAiAnyPiiCategory",
+    "firewallForAiCustomTopicCategoriesScoresMin",
+    "firewallForAiCustomTopicCategories_score",
+    "firewallForAiCustomTopicCategories_topicLabel",
+    "firewallForAiInjectionScore",
+    "firewallForAiPiiCategories",
+    "firewallForAiUnsafeTopicCategories",
+    "httpApplicationVersion",
+    "leakedCredentialCheckResult",
+    "originResponseDurationMs",
+    "originResponseHeaderReceiveDurationMs",
+    "originResponseStatus",
+    "originTcpHandshakeDurationMs",
+    "originTlsHandshakeDurationMs",
+    "originTlsKeyExchangeGroup",
+    "payPerCrawlStatus",
+    "productMatches_product",
+    "productMatches_ruleIds",
+    "productMatches_rulesetId",
+    "productMatches_rulesetVersion",
+    "rayName",
+    "requestSource",
+    "rulesMetadata_metadataKey",
+    "rulesMetadata_metadataValue",
+    "rulesMetadata_ruleId",
+    "schemaValidationLearnedOutcome",
+    "schemaValidationLearnedViolations_errorClass",
+    "schemaValidationLearnedViolations_errorDetail",
+    "schemaValidationLearnedViolations_location",
+    "schemaValidationLearnedViolations_target",
+    "schemaValidationUploadedOutcome",
+    "schemaValidationUploadedViolations_errorClass",
+    "schemaValidationUploadedViolations_errorDetail",
+    "schemaValidationUploadedViolations_location",
+    "schemaValidationUploadedViolations_target",
+    "securityAction",
+    "securitySource",
+    "sessionIdHash",
+    "userAgent",
+    "userAgentBrowser",
+    "userAgentOS",
+    "userAgentOs",
+    "verifiedBotCategory",
+    "webAssetsLabelsManaged",
+    "webAssetsOperationId",
+    "zoneVersion"
+  ],
+  "public_record_fields": [
+    "datetime",
+    "beingId",
+    "clientRequestPath",
+    "clientRequestHTTPMethodName",
+    "edgeResponseStatus"
+  ],
+  "publication_transform": {
+    "beingId": {
+      "exact_user_agent_persisted": false,
+      "key_epoch": "v1",
+      "key_fingerprint": "b353473d45ad5614",
+      "literal_client_ip_persisted": false,
+      "network_pseudonym_persisted": false,
+      "scheme": "sha256(HMAC-SHA256(clientIP) || exact userAgent)"
+    },
+    "clientRequestPath": {
+      "domain": "crawlerbait:path:v1",
+      "key_epoch": "v1",
+      "offered_public_paths_literal": true,
+      "offered_resolution": "crawlerbait-owned-public-surface-v1",
+      "raw_unoffered_path_persisted": false,
+      "scheme": "literal offered path else HMAC-SHA256 opaque Bait path"
+    },
+    "phenotype": {
+      "domain": "crawlerbait:phenotype:v1",
+      "raw_provider_values_persisted": false,
+      "scheme": "keyed irreversible field-interference"
+    }
+  },
+  "published_response": {
+    "data": {
+      "viewer": {
+        "zones": [
+          {
+            "records": [
+              {
+                "beingId": "5e799495316e57f07453e0e6",
+                "clientRequestHTTPMethodName": "GET",
+                "clientRequestPath": "/~/2567328ee21f2043599ffa53",
+                "datetime": "2027-01-02T14:28:20Z",
+                "edgeResponseStatus": 404
+              },
+              {
+                "beingId": "0269e80af8f3932188bbebea",
+                "clientRequestHTTPMethodName": "GET",
+                "clientRequestPath": "/~/ecc06a945fc90ea6de0d89bb",
+                "datetime": "2027-01-02T14:17:17Z",
+                "edgeResponseStatus": 401
+              },
+              {
+                "beingId": "8e7c967f56f3d743ce5d33b4",
+                "clientRequestHTTPMethodName": "GET",
+                "clientRequestPath": "/~/5475a6bbc9813d59a4f3a703",
+                "datetime": "2027-01-02T18:05:45Z",
+                "edgeResponseStatus": 200
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "semantic_filters": [],
+  "source": "cloudflare:httpRequestsAdaptive",
+  "transport_filter": "datetime range only",
+  "version": 5,
+  "window": {
+    "end": "2027-01-02T18:21:37Z",
+    "start": "2027-01-02T06:30:21Z"
+  }
+}
